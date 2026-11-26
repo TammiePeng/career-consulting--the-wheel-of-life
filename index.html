@@ -94,7 +94,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
 <button id="dlpng" type="button" class="pri">下載圖片 (PNG)</button>
 <button id="dlpdf" type="button" class="pri">下載 PDF</button>
 </div>
-<p id="dlnote">完成後,請用手機截圖保存,再傳給你的諮商師。</p>
+<p id="dlnote">完成後,請用手機截圖保存,再傳給你的諮詢師。</p>
 <p id="dlmsg" role="status"></p>
 <button id="reset" type="button">重新開始</button>
 </div>
@@ -275,7 +275,7 @@ dl={save:function(o){return new Promise(function(res,rej){
   a.href=u;a.download=o.filename;document.body.appendChild(a);a.click();document.body.removeChild(a);
   setTimeout(function(){URL.revokeObjectURL(u)},4000);res()}catch(e){rej(e)}})}};
 document.getElementById('acts').hidden=false;
-document.getElementById('dlnote').textContent='完成後,按上面的按鈕保存結果,再傳給你的諮商師。也可以直接用手機截圖。';
+document.getElementById('dlnote').textContent='完成後,按上面的按鈕保存結果,再傳給你的諮詢師。也可以直接用手機截圖。';
 (function(){var t=new Date(),p=function(n){return String(n).padStart(2,'0')};
   document.getElementById('cdate').value=t.getFullYear()+'-'+p(t.getMonth()+1)+'-'+p(t.getDate())})();
 setMode('cur');draw();
